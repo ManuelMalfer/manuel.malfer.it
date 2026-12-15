@@ -38,6 +38,8 @@
     transition:background .25s,color .25s,border-color .25s,transform .25s}
   .links a:hover,.links a:focus-visible{background:#eaeaea;color:#050505;border-color:#eaeaea;transform:translateY(-2px);outline:none}
   .hint{opacity:.5}
+  .studio{pointer-events:auto;color:inherit;text-decoration:underline;text-underline-offset:3px}
+  .studio:hover,.studio:focus-visible{color:#fff;outline:none}
   .tag{max-width:28ch;opacity:.8;text-transform:none;letter-spacing:0;font-size:.85rem;line-height:1.55}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   @media (max-width:640px){
@@ -55,7 +57,8 @@
   <div class="ui">
     <div class="row"><span><i class="dot"></i>manuel.malfer.it</span></div>
     <div class="row">
-      <p class="tag">Consulente alimentare</p>
+      <p class="tag">© <span id="anno">2026</span> <a class="studio" href="https://studio.malfer.it/" target="_blank" rel="noopener">Malfer Studio</a></p>
+      <script>document.getElementById("anno").textContent = new Date().getFullYear();</script>
       <div class="links">
         <a href="https://www.instagram.com/malfer_jr/" target="_blank" rel="noopener">Instagram</a>
         <a href="mailto:manuel.malfer@marchispa.com">Scrivimi</a>
